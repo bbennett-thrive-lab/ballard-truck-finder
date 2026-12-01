@@ -16,8 +16,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.810Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -37,8 +39,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.810Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -58,8 +62,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.811Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -79,8 +85,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.811Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -100,8 +108,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.811Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -121,8 +131,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.811Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -143,8 +155,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.811Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -163,10 +177,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_homepage_carousel",
-    "lastScrapedAt": "2026-11-29T23:56:33.681Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.849Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-11-07",
@@ -185,8 +199,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.812Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -206,8 +222,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.812Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -227,8 +245,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.812Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -248,8 +268,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.812Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -269,8 +291,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.812Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -291,8 +315,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.813Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -312,8 +338,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.813Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -333,8 +361,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.813Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -354,8 +384,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.813Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -375,8 +407,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.813Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -396,8 +430,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.814Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -417,8 +453,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.814Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -438,8 +476,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.814Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -459,8 +499,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.814Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -480,8 +522,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.814Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -502,8 +546,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.814Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -523,8 +569,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.815Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -544,8 +592,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.815Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -565,8 +615,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.815Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -586,8 +638,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.815Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -607,8 +661,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.815Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -629,8 +685,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.815Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -650,8 +708,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.815Z",
-    "notes": [],
-    "dataStatus": "fresh",
+    "notes": [
+      "Retained while Urban Family Brewing refresh is incomplete."
+    ],
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -671,30 +731,10 @@
     "sourceStatus": "live",
     "confidence": "venue",
     "lastScrapedAt": "2026-11-29T23:56:34.815Z",
-    "notes": [],
-    "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
-  },
-  {
-    "date": "2026-11-28",
-    "start": "13:00",
-    "end": "20:00",
-    "truck": "Outsider BBQ",
-    "venue": "Yonder Cider x Bale Breaker",
-    "address": "826 NW 49th St",
-    "cuisine": "Food truck",
-    "tags": [
-      "Lunch"
-    ],
-    "source": "https://www.bbycballard.com/food-trucks-1-1",
-    "sourceType": "venue_calendar",
-    "sourceStatus": "live",
-    "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.695Z",
     "notes": [
-      "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-97wmr-xbjjz"
+      "Retained while Urban Family Brewing refresh is incomplete."
     ],
-    "dataStatus": "fresh",
+    "dataStatus": "stale",
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
@@ -713,10 +753,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:34.816Z",
-    "notes": [],
+    "lastScrapedAt": "2026-12-01T08:29:46.540Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-11-29",
@@ -734,33 +776,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:34.816Z",
-    "notes": [],
-    "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
-  },
-  {
-    "date": "2026-11-29",
-    "start": "13:00",
-    "end": "20:00",
-    "truck": "Tacos & Beer",
-    "venue": "Yonder Cider x Bale Breaker",
-    "address": "826 NW 49th St",
-    "cuisine": "Mexican",
-    "tags": [
-      "Tacos",
-      "Lunch"
-    ],
-    "source": "https://www.bbycballard.com/food-trucks-1-1",
-    "sourceType": "venue_calendar",
-    "sourceStatus": "live",
-    "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.695Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.540Z",
     "notes": [
-      "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-byg92-wyndl"
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-11-30",
@@ -778,31 +799,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:34.816Z",
-    "notes": [],
-    "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
-  },
-  {
-    "date": "2026-11-30",
-    "start": "17:00",
-    "end": "20:00",
-    "truck": "Russo Pizzarium",
-    "venue": "Stoup Brewing - Ballard",
-    "address": "1108 NW 52nd St",
-    "cuisine": "Pizza",
-    "tags": [
-      "Pizza",
-      "Dinner"
+    "lastScrapedAt": "2026-12-01T08:29:46.541Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "source": "https://www.stoupbrewing.com/ballard/",
-    "sourceType": "venue_calendar",
-    "sourceStatus": "live",
-    "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.878Z",
-    "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-01",
@@ -820,10 +822,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:34.816Z",
-    "notes": [],
+    "lastScrapedAt": "2026-12-01T08:29:46.541Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-01",
@@ -841,10 +845,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.878Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.183Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-02",
@@ -862,10 +866,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:34.816Z",
-    "notes": [],
+    "lastScrapedAt": "2026-12-01T08:29:46.541Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-02",
@@ -882,12 +888,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.703Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.963Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-t5s7d"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-02",
@@ -906,10 +912,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.879Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.184Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-03",
@@ -927,10 +933,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:34.816Z",
-    "notes": [],
+    "lastScrapedAt": "2026-12-01T08:29:46.541Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-03",
@@ -947,12 +955,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.703Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.963Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hzdwx4grkcr5ffd-hssdh-ljblz-rdbcb-e6xyw-nblsn-fsxxl-p2bey"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-03",
@@ -970,10 +978,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.879Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.184Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-04",
@@ -992,10 +1000,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:34.816Z",
-    "notes": [],
+    "lastScrapedAt": "2026-12-01T08:29:46.541Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-04",
@@ -1012,12 +1022,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.703Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.962Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/385xg5dc3cpsfkj-8hf4l-d8xfl-5gf6t-fb78h-h6r9t-zt7hz-f3wbz-yt57z-wa7b8-5m9gr-4bxp5-9ttlg-e3c6l-btp56-za2na-yzdhw-2p7g7-8cjw8-4lnl4-3cwxb-yx6fa-kmxdc-dhfps-btkbb-2t887-lcrpj-b658h-2396r-53kh7"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-04",
@@ -1035,10 +1045,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.880Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.184Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-05",
@@ -1056,10 +1066,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.880Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.185Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-05",
@@ -1077,10 +1087,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:34.816Z",
-    "notes": [],
+    "lastScrapedAt": "2026-12-01T08:29:46.542Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-05",
@@ -1098,12 +1110,35 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.702Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.962Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-t37he"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-06",
+    "start": "08:00",
+    "end": "12:00",
+    "truck": "9th and Hennepin",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Breakfast sandwiches",
+    "tags": [
+      "Breakfast",
+      "Sandwiches"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.542Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-06",
@@ -1123,10 +1158,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.882Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.185Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-06",
+    "start": "13:00",
+    "end": "19:00",
+    "truck": "Kaosamai",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Thai",
+    "tags": [
+      "Thai",
+      "Lunch"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.542Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-06",
@@ -1144,12 +1202,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.702Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.962Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-byg92-bcdps"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-07",
@@ -1170,10 +1228,33 @@
     "confidence": "venue",
     "truckUrl": "https://www.whereyaatmatt.com/",
     "menuUrl": "https://www.whereyaatmatt.com/menu",
-    "lastScrapedAt": "2026-11-29T23:56:33.883Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.186Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-08",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Georgia's Greek",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Greek",
+    "tags": [
+      "Greek",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.542Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-08",
@@ -1191,12 +1272,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.702Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.962Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hjccs5bmxk79edm-wmc3h-fgxee-wr2em-wazjt-dgttf"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-08",
@@ -1213,10 +1294,34 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.883Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.186Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-09",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Impeccable Chicken",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Fried chicken",
+    "tags": [
+      "Chicken",
+      "Comfort food",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.542Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-09",
@@ -1233,12 +1338,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.702Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.962Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-wxpm4-482wt"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-09",
@@ -1256,10 +1361,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.884Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.187Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-10",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Burger Planet",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Burgers",
+    "tags": [
+      "Burgers",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.542Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-10",
@@ -1276,12 +1404,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.702Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.962Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hzdwx4grkcr5ffd-hssdh-ljblz-rdbcb-wyfy5-8mkxc-4c6wa"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-10",
@@ -1300,10 +1428,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.884Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.187Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-11",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Tacos and Beer",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Mexican",
+    "tags": [
+      "Tacos",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.543Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-11",
@@ -1322,12 +1473,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.701Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.962Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/spkpzc3xel682bn-haz3l-wk4j5"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-11",
@@ -1345,10 +1496,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.884Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.187Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-12",
@@ -1366,10 +1517,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.885Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.188Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-12",
+    "start": "13:00",
+    "end": "20:00",
+    "truck": "Oskar's Pizza",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Pizza",
+    "tags": [
+      "Pizza",
+      "Lunch"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.543Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-12",
@@ -1386,12 +1560,35 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.701Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.961Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-97wmr-g568h"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-13",
+    "start": "08:00",
+    "end": "12:00",
+    "truck": "9th and Hennepin",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Breakfast sandwiches",
+    "tags": [
+      "Breakfast",
+      "Sandwiches"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.543Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-13",
@@ -1409,10 +1606,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.885Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.189Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-13",
+    "start": "13:00",
+    "end": "19:00",
+    "truck": "Now Make Me A Sandwich",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Sandwiches",
+    "tags": [
+      "Sandwiches",
+      "Lunch"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.543Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-13",
@@ -1430,12 +1650,35 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.701Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.961Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-byg92-kelzm-erjs9"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-14",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Empanadas El Pachi",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Empanadas",
+    "tags": [
+      "Empanadas",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.543Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-14",
@@ -1453,10 +1696,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.886Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.189Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-15",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "BurgerDOM",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Burgers",
+    "tags": [
+      "Burgers",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.544Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-15",
@@ -1474,10 +1740,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.886Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.190Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-16",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Katmandu Momocha",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Nepalese",
+    "tags": [
+      "Momos",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.544Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-16",
@@ -1494,12 +1783,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.701Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.961Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-rdg4d"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-16",
@@ -1518,10 +1807,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.886Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.190Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-17",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Alebrijes",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Mexican",
+    "tags": [
+      "Mexican",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.544Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-17",
@@ -1538,12 +1850,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.700Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.961Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hzdwx4grkcr5ffd-hssdh-ljblz-rdbcb-e6xyw-nblsn-6yhn5"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-17",
@@ -1560,10 +1872,34 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.887Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.191Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-18",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Birrieria Pepe El Toro",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Birria",
+    "tags": [
+      "Tacos",
+      "Birria",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.544Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-18",
@@ -1580,12 +1916,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.700Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.961Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/385xg5dc3cpsfkj-8hf4l-d8xfl-5gf6t-fb78h-h6r9t-zt7hz-f3wbz-yt57z-wa7b8-5m9gr-4bxp5-9ttlg-e3c6l-btp56-za2na-yzdhw-2p7g7-8cjw8-4lnl4-3cwxb-yx6fa-kmxdc-dhfps-btkbb-2t887-lcrpj-b658h-2396r-sm2cr"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-18",
@@ -1603,10 +1939,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.887Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.191Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-19",
@@ -1624,10 +1960,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.888Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.192Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-19",
+    "start": "13:00",
+    "end": "20:00",
+    "truck": "Momo Express",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Nepalese",
+    "tags": [
+      "Momos",
+      "Lunch"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.544Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-19",
@@ -1645,12 +2004,35 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.700Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.961Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-r7ahs"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-20",
+    "start": "08:00",
+    "end": "12:00",
+    "truck": "9th and Hennepin",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Breakfast sandwiches",
+    "tags": [
+      "Breakfast",
+      "Sandwiches"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.546Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-20",
@@ -1670,10 +2052,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.888Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.192Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-20",
+    "start": "13:00",
+    "end": "19:00",
+    "truck": "Kaosamai",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Thai",
+    "tags": [
+      "Thai",
+      "Lunch"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.546Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-20",
@@ -1691,12 +2096,35 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.700Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.960Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-763rj"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-21",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "La Riviera Maya",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Mexican",
+    "tags": [
+      "Mexican",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.547Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-21",
@@ -1717,10 +2145,33 @@
     "confidence": "venue",
     "truckUrl": "https://www.whereyaatmatt.com/",
     "menuUrl": "https://www.whereyaatmatt.com/menu",
-    "lastScrapedAt": "2026-11-29T23:56:33.890Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.193Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-22",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Georgia's Greek",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Greek",
+    "tags": [
+      "Greek",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.547Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-22",
@@ -1738,12 +2189,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.700Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.960Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hjccs5bmxk79edm-wmc3h-fgxee-wr2em-wazjt-w6hm6"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-22",
@@ -1760,10 +2211,34 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.891Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.193Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-23",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Impeccable Chicken",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Fried chicken",
+    "tags": [
+      "Chicken",
+      "Comfort food",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.547Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-23",
@@ -1780,12 +2255,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.700Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.960Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-wxpm4-ps3a5"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-23",
@@ -1803,10 +2278,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.891Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.194Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-24",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Burger Planet",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Burgers",
+    "tags": [
+      "Burgers",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.547Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-24",
@@ -1825,10 +2323,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.892Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.194Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-25",
@@ -1846,10 +2344,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.892Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.194Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-26",
@@ -1867,10 +2365,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-11-29T23:56:33.892Z",
+    "lastScrapedAt": "2026-12-01T08:29:46.195Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-26",
+    "start": "13:00",
+    "end": "20:00",
+    "truck": "Oskar's Pizza",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Pizza",
+    "tags": [
+      "Pizza",
+      "Lunch"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.547Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-26",
@@ -1887,12 +2408,79 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.699Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.960Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-97wmr-clg8e"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-27",
+    "start": "08:00",
+    "end": "21:00",
+    "truck": "9th and Hennepin",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Breakfast sandwiches",
+    "tags": [
+      "Breakfast",
+      "Sandwiches"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.547Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-27",
+    "start": "13:00",
+    "end": "19:00",
+    "truck": "Kaosamai",
+    "venue": "Stoup Brewing - Ballard",
+    "address": "1108 NW 52nd St",
+    "cuisine": "Thai",
+    "tags": [
+      "Thai",
+      "Lunch"
+    ],
+    "source": "https://www.stoupbrewing.com/ballard/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.195Z",
+    "notes": [],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-27",
+    "start": "13:00",
+    "end": "19:00",
+    "truck": "Now Make Me A Sandwich",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Sandwiches",
+    "tags": [
+      "Sandwiches",
+      "Lunch"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.547Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-27",
@@ -1910,12 +2498,102 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.699Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.960Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-28",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Empanadas El Pachi",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Empanadas",
+    "tags": [
+      "Empanadas",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.547Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-28",
+    "start": "17:00",
+    "end": "20:00",
+    "truck": "Russo Pizzarium",
+    "venue": "Stoup Brewing - Ballard",
+    "address": "1108 NW 52nd St",
+    "cuisine": "Pizza",
+    "tags": [
+      "Pizza",
+      "Dinner"
+    ],
+    "source": "https://www.stoupbrewing.com/ballard/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.196Z",
+    "notes": [],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-29",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "BurgerDOM",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Burgers",
+    "tags": [
+      "Burgers",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.548Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-30",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Katmandu Momocha",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Nepalese",
+    "tags": [
+      "Momos",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.548Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   },
   {
     "date": "2026-12-30",
@@ -1932,11 +2610,34 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-11-29T23:56:33.699Z",
+    "lastScrapedAt": "2026-12-01T08:29:45.959Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-rdg4d-7c9n2"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
+  },
+  {
+    "date": "2026-12-31",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Alebrijes",
+    "venue": "Urban Family Brewing",
+    "address": "1103 NW 52nd St",
+    "cuisine": "Mexican",
+    "tags": [
+      "Mexican",
+      "Dinner"
+    ],
+    "source": "https://urbanfamilybrewing.com/home/calendar/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-01T08:29:46.548Z",
+    "notes": [
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-01T08:29:45.544Z"
   }
 ]
