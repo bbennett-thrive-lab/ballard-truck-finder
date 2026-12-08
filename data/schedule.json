@@ -162,27 +162,6 @@
     "lastVerifiedAt": "2026-11-29T23:56:33.268Z"
   },
   {
-    "date": "2026-11-06",
-    "start": "16:30",
-    "end": "19:30",
-    "truck": "Kaosamai",
-    "venue": "Lucky Envelope Brewing",
-    "address": "907 NW 50th St",
-    "cuisine": "Thai",
-    "tags": [
-      "Thai",
-      "Dinner"
-    ],
-    "source": "https://www.luckyenvelopebrewing.com/",
-    "sourceType": "venue_calendar",
-    "sourceStatus": "live",
-    "confidence": "venue_homepage_carousel",
-    "lastScrapedAt": "2026-12-07T00:03:52.944Z",
-    "notes": [],
-    "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
-  },
-  {
     "date": "2026-11-07",
     "start": "13:00",
     "end": "20:00",
@@ -753,12 +732,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.995Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.580Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-11-29",
@@ -776,12 +755,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.995Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.580Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-11-30",
@@ -799,12 +778,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.995Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.580Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-01",
@@ -822,12 +801,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.995Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.580Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-02",
@@ -845,12 +824,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.995Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.580Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-03",
@@ -868,12 +847,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.996Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.580Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-04",
@@ -892,12 +871,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.996Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.581Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-05",
@@ -915,35 +894,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.996Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.581Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
-  },
-  {
-    "date": "2026-12-05",
-    "start": "13:00",
-    "end": "20:00",
-    "truck": "Wich Came First",
-    "venue": "Yonder Cider x Bale Breaker",
-    "address": "826 NW 49th St",
-    "cuisine": "Sandwiches",
-    "tags": [
-      "Lunch",
-      "Sandwiches"
-    ],
-    "source": "https://www.bbycballard.com/food-trucks-1-1",
-    "sourceType": "venue_calendar",
-    "sourceStatus": "live",
-    "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.057Z",
-    "notes": [
-      "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-t37he"
-    ],
-    "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-06",
@@ -961,35 +917,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.996Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.581Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
-  },
-  {
-    "date": "2026-12-06",
-    "start": "13:00",
-    "end": "19:00",
-    "truck": "El Pirata Tortas Y Burritos / Now Make Me A Sandwich",
-    "venue": "Stoup Brewing - Ballard",
-    "address": "1108 NW 52nd St",
-    "cuisine": "Mexican and sandwiches",
-    "tags": [
-      "Tortas",
-      "Burritos",
-      "Sandwiches",
-      "Lunch"
-    ],
-    "source": "https://www.stoupbrewing.com/ballard/",
-    "sourceType": "venue_calendar",
-    "sourceStatus": "live",
-    "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.063Z",
-    "notes": [],
-    "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-06",
@@ -1007,12 +940,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.996Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.581Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-06",
@@ -1030,34 +963,35 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.057Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.771Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-byg92-bcdps"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "start": "16:00",
     "end": "20:00",
-    "truck": "Heart in Seoul",
+    "truck": "Plaza Garcia",
     "venue": "Obec Brewing",
     "address": "1144 NW 52nd St",
-    "cuisine": "Food truck",
+    "cuisine": "Mexican",
     "tags": [
+      "Mexican",
       "Dinner"
     ],
     "source": "https://obecbrewing.com/",
     "sourceType": "homepage_today",
     "sourceStatus": "live",
     "confidence": "today_only",
-    "lastScrapedAt": "2026-12-07T00:03:53.886Z",
+    "lastScrapedAt": "2026-12-08T06:03:51.765Z",
     "notes": [
       "Obec homepage only exposes today's truck; date is in America/Los_Angeles."
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-07",
@@ -1078,10 +1012,10 @@
     "confidence": "venue",
     "truckUrl": "https://www.whereyaatmatt.com/",
     "menuUrl": "https://www.whereyaatmatt.com/menu",
-    "lastScrapedAt": "2026-12-07T00:03:53.063Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.749Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-08",
@@ -1099,12 +1033,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.996Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.581Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-08",
@@ -1122,12 +1056,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.056Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.771Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hjccs5bmxk79edm-wmc3h-fgxee-wr2em-wazjt-dgttf"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-08",
@@ -1144,10 +1078,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.064Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.750Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-09",
@@ -1166,12 +1100,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.996Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.581Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-09",
@@ -1188,12 +1122,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.056Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.771Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-wxpm4-482wt"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-09",
@@ -1211,10 +1145,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.064Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.750Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-10",
@@ -1232,12 +1166,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.997Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.581Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-10",
@@ -1254,12 +1188,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.056Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.771Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hzdwx4grkcr5ffd-hssdh-ljblz-rdbcb-wyfy5-8mkxc-4c6wa"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-10",
@@ -1278,10 +1212,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.064Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.750Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-11",
@@ -1299,12 +1233,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.997Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.581Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-11",
@@ -1323,12 +1257,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.056Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.770Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/spkpzc3xel682bn-haz3l-wk4j5"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-11",
@@ -1346,10 +1280,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.065Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.751Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-12",
@@ -1367,10 +1301,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.065Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.751Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-12",
@@ -1388,12 +1322,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.997Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.581Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-12",
@@ -1410,12 +1344,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.056Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.770Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-97wmr-g568h"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-13",
@@ -1433,12 +1367,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.997Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.581Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-13",
@@ -1456,10 +1390,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.066Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.752Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-13",
@@ -1477,12 +1411,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.997Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.581Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-13",
@@ -1500,12 +1434,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.056Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.770Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-byg92-kelzm-erjs9"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-14",
@@ -1523,12 +1457,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.998Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.581Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-14",
@@ -1546,10 +1480,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.068Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.752Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-15",
@@ -1567,12 +1501,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.998Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-15",
@@ -1590,10 +1524,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.068Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.752Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-16",
@@ -1611,12 +1545,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.998Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-16",
@@ -1633,12 +1567,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.056Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.770Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-rdg4d"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-16",
@@ -1657,10 +1591,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.069Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.753Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-17",
@@ -1678,12 +1612,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.998Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-17",
@@ -1700,12 +1634,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.055Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.770Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hzdwx4grkcr5ffd-hssdh-ljblz-rdbcb-e6xyw-nblsn-6yhn5"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-17",
@@ -1722,10 +1656,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.069Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.753Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-18",
@@ -1744,12 +1678,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.998Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-18",
@@ -1766,12 +1700,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.055Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.770Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/385xg5dc3cpsfkj-8hf4l-d8xfl-5gf6t-fb78h-h6r9t-zt7hz-f3wbz-yt57z-wa7b8-5m9gr-4bxp5-9ttlg-e3c6l-btp56-za2na-yzdhw-2p7g7-8cjw8-4lnl4-3cwxb-yx6fa-kmxdc-dhfps-btkbb-2t887-lcrpj-b658h-2396r-sm2cr"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-18",
@@ -1789,10 +1723,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.069Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.753Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-19",
@@ -1810,10 +1744,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.070Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.754Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-19",
@@ -1831,12 +1765,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.998Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-19",
@@ -1854,12 +1788,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.055Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.770Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-r7ahs"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-20",
@@ -1877,12 +1811,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.998Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-20",
@@ -1902,10 +1836,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.070Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.754Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-20",
@@ -1923,12 +1857,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.998Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-20",
@@ -1946,12 +1880,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.055Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.770Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-763rj"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-21",
@@ -1969,12 +1903,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.999Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-21",
@@ -1995,10 +1929,10 @@
     "confidence": "venue",
     "truckUrl": "https://www.whereyaatmatt.com/",
     "menuUrl": "https://www.whereyaatmatt.com/menu",
-    "lastScrapedAt": "2026-12-07T00:03:53.070Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.754Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-22",
@@ -2016,12 +1950,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.999Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-22",
@@ -2039,12 +1973,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.055Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.770Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hjccs5bmxk79edm-wmc3h-fgxee-wr2em-wazjt-w6hm6"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-22",
@@ -2061,10 +1995,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.071Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.754Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-23",
@@ -2083,12 +2017,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.999Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-23",
@@ -2105,12 +2039,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.055Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.769Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-wxpm4-ps3a5"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-23",
@@ -2128,10 +2062,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.071Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.755Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-24",
@@ -2149,12 +2083,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.999Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-24",
@@ -2173,10 +2107,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.072Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.756Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-25",
@@ -2194,10 +2128,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.073Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.757Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-26",
@@ -2215,10 +2149,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.073Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.757Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-26",
@@ -2236,12 +2170,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.999Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-26",
@@ -2258,12 +2192,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.055Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.769Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-97wmr-clg8e"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-27",
@@ -2281,12 +2215,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.999Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.582Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-27",
@@ -2304,10 +2238,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.073Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.757Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-27",
@@ -2325,12 +2259,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.999Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.583Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-27",
@@ -2348,12 +2282,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.055Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.769Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-28",
@@ -2371,12 +2305,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.999Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.583Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-28",
@@ -2394,10 +2328,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.073Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.757Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-29",
@@ -2415,12 +2349,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.999Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.583Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-29",
@@ -2438,10 +2372,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.074Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.758Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-30",
@@ -2459,12 +2393,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:54.000Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.583Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-30",
@@ -2481,12 +2415,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-07T00:03:53.054Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.769Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-rdg4d-7c9n2"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-30",
@@ -2505,10 +2439,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.074Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.758Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-31",
@@ -2526,12 +2460,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:54.000Z",
+    "lastScrapedAt": "2026-12-08T06:03:50.583Z",
     "notes": [
       "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2026-12-31",
@@ -2548,10 +2482,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.074Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.758Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2027-01-01",
@@ -2569,10 +2503,33 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.074Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.759Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-02",
+    "start": "12:00",
+    "end": "19:00",
+    "truck": "Wich Came First",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Sandwiches",
+    "tags": [
+      "Lunch",
+      "Sandwiches"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.773Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-r7ahs-anzze"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   },
   {
     "date": "2027-01-02",
@@ -2590,9 +2547,397 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-07T00:03:53.075Z",
+    "lastScrapedAt": "2026-12-08T06:03:49.759Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-07T00:03:52.537Z"
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-03",
+    "start": "12:00",
+    "end": "19:00",
+    "truck": "Tacos & Beer",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Mexican",
+    "tags": [
+      "Tacos",
+      "Lunch"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.773Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m-btddm"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-03",
+    "start": "13:00",
+    "end": "19:00",
+    "truck": "El Pirata Tortas Y Burritos / Now Make Me A Sandwich",
+    "venue": "Stoup Brewing - Ballard",
+    "address": "1108 NW 52nd St",
+    "cuisine": "Mexican and sandwiches",
+    "tags": [
+      "Tortas",
+      "Burritos",
+      "Sandwiches",
+      "Lunch"
+    ],
+    "source": "https://www.stoupbrewing.com/ballard/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-08T06:03:49.759Z",
+    "notes": [],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-06",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Split Open and Melt",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Food truck",
+    "tags": [
+      "Dinner"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.773Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-wxpm4-482wt-5axsr"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-07",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "WISEGUY ITALIAN",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Food truck",
+    "tags": [
+      "Dinner"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.773Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/385xg5dc3cpsfkj-8hf4l-d8xfl-5gf6t-fb78h-h6r9t-zt7hz-f3wbz-yt57z-wa7b8-5m9gr-4bxp5-9ttlg-e3c6l-btp56-za2na-yzdhw-2p7g7-8cjw8-4lnl4-3cwxb-yx6fa-kmxdc-dhfps-btkbb-2t887-lcrpj-b658h-2396r-sm2cr-fhn4w"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-08",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Paparepas",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Arepas",
+    "tags": [
+      "Arepas",
+      "Venezuelan",
+      "Dinner"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.773Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/spkpzc3xel682bn-haz3l-wk4j5-tlp39"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-09",
+    "start": "12:00",
+    "end": "20:00",
+    "truck": "Georgia's Greek",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Greek",
+    "tags": [
+      "Greek",
+      "Lunch"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.773Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/hjccs5bmxk79edm-wmc3h-fgxee-ymdty"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-10",
+    "start": "12:00",
+    "end": "20:00",
+    "truck": "Tacos & Beer",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Mexican",
+    "tags": [
+      "Tacos",
+      "Lunch"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.772Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m-9r8hs"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-14",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Heart in Seoul",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Food truck",
+    "tags": [
+      "Dinner"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.772Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/hzdwx4grkcr5ffd-hssdh-ljblz-rdbcb-e6xyw-nblsn-6yhn5-9tssj"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-16",
+    "start": "12:00",
+    "end": "19:00",
+    "truck": "Wich Came First",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Sandwiches",
+    "tags": [
+      "Lunch",
+      "Sandwiches"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.772Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-r7ahs-anzze-d3d7r"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-17",
+    "start": "12:00",
+    "end": "19:00",
+    "truck": "Tacos & Beer",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Mexican",
+    "tags": [
+      "Tacos",
+      "Lunch"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.772Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m-k3gzk"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-20",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Split Open and Melt",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Food truck",
+    "tags": [
+      "Dinner"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.772Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-wxpm4-482wt-5axsr-38pwm"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-22",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Paparepas",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Arepas",
+    "tags": [
+      "Arepas",
+      "Venezuelan",
+      "Dinner"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.772Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/spkpzc3xel682bn-haz3l-wk4j5-anf8f"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-23",
+    "start": "12:00",
+    "end": "20:00",
+    "truck": "Georgia's Greek",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Greek",
+    "tags": [
+      "Greek",
+      "Lunch"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.772Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/hjccs5bmxk79edm-wmc3h-fgxee-ymdty-hwny2"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-24",
+    "start": "12:00",
+    "end": "19:00",
+    "truck": "Tacos & Beer",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Mexican",
+    "tags": [
+      "Tacos",
+      "Lunch"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.772Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m-fsnla"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-28",
+    "start": "16:00",
+    "end": "20:00",
+    "truck": "Heart in Seoul",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Food truck",
+    "tags": [
+      "Dinner"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.772Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/hzdwx4grkcr5ffd-hssdh-ljblz-rdbcb-e6xyw-nblsn-6yhn5-9tssj-8rc5g"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-30",
+    "start": "12:00",
+    "end": "19:00",
+    "truck": "Wich Came First",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Sandwiches",
+    "tags": [
+      "Lunch",
+      "Sandwiches"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.772Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-r7ahs-anzze-d3d7r-jwzn4"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
+  },
+  {
+    "date": "2027-01-31",
+    "start": "12:00",
+    "end": "19:00",
+    "truck": "Tacos & Beer",
+    "venue": "Yonder Cider x Bale Breaker",
+    "address": "826 NW 49th St",
+    "cuisine": "Mexican",
+    "tags": [
+      "Tacos",
+      "Lunch"
+    ],
+    "source": "https://www.bbycballard.com/food-trucks-1-1",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue_calendar_api",
+    "lastScrapedAt": "2026-12-08T06:03:49.771Z",
+    "notes": [
+      "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m-8dt5r"
+    ],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-08T06:03:49.220Z"
   }
 ]
