@@ -763,13 +763,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.123Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.871Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-11-29",
@@ -787,13 +786,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.124Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.872Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-11-30",
@@ -811,13 +809,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.124Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.873Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-01",
@@ -835,13 +832,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.124Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.873Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-02",
@@ -859,13 +855,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.125Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.874Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-03",
@@ -883,13 +878,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.125Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.874Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-04",
@@ -908,13 +902,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.125Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.875Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-05",
@@ -932,13 +925,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.125Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.875Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-06",
@@ -956,13 +948,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.126Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.876Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-06",
@@ -980,13 +971,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.126Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.876Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-08",
@@ -1004,13 +994,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.126Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.876Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-09",
@@ -1029,13 +1018,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.126Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.877Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-10",
@@ -1053,13 +1041,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.127Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.877Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-11",
@@ -1077,13 +1064,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.127Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.877Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-12",
@@ -1101,13 +1087,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.127Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.878Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-13",
@@ -1125,13 +1110,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.127Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.878Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-13",
@@ -1149,13 +1133,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.127Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.879Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-14",
@@ -1173,13 +1156,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.128Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.879Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-15",
@@ -1197,13 +1179,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.128Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.879Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-15",
@@ -1220,33 +1201,35 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.218Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.079Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/c2zfmng7ydbgs34"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
-    "date": "2026-12-15",
-    "start": "17:00",
+    "date": "2026-12-16",
+    "start": "16:00",
     "end": "20:00",
-    "truck": "Tacos & Beer",
-    "venue": "Stoup Brewing - Ballard",
-    "address": "1108 NW 52nd St",
-    "cuisine": "Mexican",
+    "truck": "Empanadas el Pachi",
+    "venue": "Obec Brewing",
+    "address": "1144 NW 52nd St",
+    "cuisine": "Empanadas",
     "tags": [
-      "Tacos",
+      "Empanadas",
       "Dinner"
     ],
-    "source": "https://www.stoupbrewing.com/ballard/",
-    "sourceType": "venue_calendar",
+    "source": "https://obecbrewing.com/",
+    "sourceType": "homepage_today",
     "sourceStatus": "live",
-    "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.376Z",
-    "notes": [],
+    "confidence": "today_only",
+    "lastScrapedAt": "2026-12-16T08:27:54.856Z",
+    "notes": [
+      "Obec homepage only exposes today's truck; date is in America/Los_Angeles."
+    ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-16",
@@ -1264,13 +1247,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.128Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.880Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-16",
@@ -1287,12 +1269,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.218Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.079Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-rdg4d"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-16",
@@ -1311,10 +1293,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.376Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.145Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-17",
@@ -1332,13 +1314,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.128Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.880Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-17",
@@ -1355,12 +1336,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.218Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.079Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hzdwx4grkcr5ffd-hssdh-ljblz-rdbcb-e6xyw-nblsn-6yhn5"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-17",
@@ -1377,10 +1358,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.377Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.145Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-18",
@@ -1399,13 +1380,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.129Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.880Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-18",
@@ -1422,12 +1402,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.218Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.079Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/385xg5dc3cpsfkj-8hf4l-d8xfl-5gf6t-fb78h-h6r9t-zt7hz-f3wbz-yt57z-wa7b8-5m9gr-4bxp5-9ttlg-e3c6l-btp56-za2na-yzdhw-2p7g7-8cjw8-4lnl4-3cwxb-yx6fa-kmxdc-dhfps-btkbb-2t887-lcrpj-b658h-2396r-sm2cr"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-18",
@@ -1445,10 +1425,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.377Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.146Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-19",
@@ -1466,10 +1446,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.377Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.146Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-19",
@@ -1487,13 +1467,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.129Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.880Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-19",
@@ -1511,12 +1490,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.217Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.078Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-r7ahs"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-20",
@@ -1534,13 +1513,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.129Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.881Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-20",
@@ -1560,10 +1538,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.378Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.146Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-20",
@@ -1581,13 +1559,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.129Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.881Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-20",
@@ -1605,12 +1582,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.217Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.078Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-763rj"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-21",
@@ -1628,13 +1605,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.130Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.881Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-21",
@@ -1655,10 +1631,10 @@
     "confidence": "venue",
     "truckUrl": "https://www.whereyaatmatt.com/",
     "menuUrl": "https://www.whereyaatmatt.com/menu",
-    "lastScrapedAt": "2026-12-15T13:50:07.378Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.147Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-22",
@@ -1676,13 +1652,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.130Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.881Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-22",
@@ -1700,12 +1675,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.217Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.078Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hjccs5bmxk79edm-wmc3h-fgxee-wr2em-wazjt-w6hm6"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-22",
@@ -1722,10 +1697,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.378Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.147Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-23",
@@ -1744,13 +1719,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.130Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.882Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-23",
@@ -1767,12 +1741,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.217Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.078Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-wxpm4-ps3a5"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-23",
@@ -1790,10 +1764,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.379Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.147Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-24",
@@ -1811,13 +1785,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.130Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.883Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-24",
@@ -1836,10 +1809,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.379Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.148Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-25",
@@ -1857,10 +1830,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.379Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.148Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-26",
@@ -1878,10 +1851,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.380Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.149Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-26",
@@ -1899,13 +1872,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.132Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.883Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-26",
@@ -1922,12 +1894,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.217Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.078Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-97wmr-clg8e"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-27",
@@ -1945,13 +1917,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.132Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.884Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-27",
@@ -1969,10 +1940,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.380Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.149Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-27",
@@ -1990,13 +1961,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.132Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.884Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-27",
@@ -2014,12 +1984,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.217Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.077Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-28",
@@ -2037,13 +2007,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.132Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.884Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-28",
@@ -2061,10 +2030,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.380Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.149Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-29",
@@ -2082,13 +2051,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.132Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.885Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-29",
@@ -2106,12 +2074,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.217Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.077Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hjccs5bmxk79edm-wmc3h-fgxee-wr2em-wazjt-w6hm6-34k89"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-29",
@@ -2129,10 +2097,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.381Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.150Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-30",
@@ -2150,13 +2118,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.132Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.885Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-30",
@@ -2173,12 +2140,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.216Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.076Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-rdg4d-7c9n2"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-30",
@@ -2197,10 +2164,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.381Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.150Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-31",
@@ -2218,13 +2185,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-14T07:40:11.133Z",
+    "lastScrapedAt": "2026-12-16T08:27:53.885Z",
     "notes": [
-      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve",
-      "Retained while Urban Family Brewing refresh is unavailable."
+      "Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve"
     ],
-    "dataStatus": "stale",
-    "lastVerifiedAt": "2026-12-14T07:40:10.813Z"
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2026-12-31",
@@ -2241,10 +2207,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.381Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.150Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-01",
@@ -2262,10 +2228,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.381Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.151Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-02",
@@ -2283,12 +2249,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.221Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.086Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-r7ahs-anzze"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-02",
@@ -2306,10 +2272,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.381Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.151Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-03",
@@ -2327,12 +2293,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.221Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.086Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m-btddm"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-03",
@@ -2352,10 +2318,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.382Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.151Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-04",
@@ -2376,10 +2342,10 @@
     "confidence": "venue",
     "truckUrl": "https://www.whereyaatmatt.com/",
     "menuUrl": "https://www.whereyaatmatt.com/menu",
-    "lastScrapedAt": "2026-12-15T13:50:07.382Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.152Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-05",
@@ -2396,10 +2362,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.382Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.152Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-06",
@@ -2417,10 +2383,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.382Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.153Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-07",
@@ -2439,10 +2405,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.383Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.153Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-08",
@@ -2461,12 +2427,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.221Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.086Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/spkpzc3xel682bn-haz3l-wk4j5-tlp39"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-08",
@@ -2484,10 +2450,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.383Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.153Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-09",
@@ -2505,12 +2471,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.221Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.085Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hjccs5bmxk79edm-wmc3h-fgxee-ymdty"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-09",
@@ -2528,10 +2494,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.383Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.154Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-10",
@@ -2549,12 +2515,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.221Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.085Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m-9r8hs"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-10",
@@ -2572,10 +2538,10 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.383Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.154Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-11",
@@ -2593,10 +2559,31 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue",
-    "lastScrapedAt": "2026-12-15T13:50:07.383Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.154Z",
     "notes": [],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
+  },
+  {
+    "date": "2027-01-12",
+    "start": "17:00",
+    "end": "20:00",
+    "truck": "Tacos & Beer",
+    "venue": "Stoup Brewing - Ballard",
+    "address": "1108 NW 52nd St",
+    "cuisine": "Mexican",
+    "tags": [
+      "Tacos",
+      "Dinner"
+    ],
+    "source": "https://www.stoupbrewing.com/ballard/",
+    "sourceType": "venue_calendar",
+    "sourceStatus": "live",
+    "confidence": "venue",
+    "lastScrapedAt": "2026-12-16T08:27:54.155Z",
+    "notes": [],
+    "dataStatus": "fresh",
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-14",
@@ -2613,12 +2600,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.221Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.085Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hzdwx4grkcr5ffd-hssdh-ljblz-rdbcb-e6xyw-nblsn-6yhn5-9tssj"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-16",
@@ -2636,12 +2623,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.221Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.085Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-r7ahs-anzze-d3d7r"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-17",
@@ -2659,12 +2646,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.220Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.084Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m-k3gzk"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-20",
@@ -2681,12 +2668,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.220Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.084Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/49wrmadtyg74wf8-ayg6d-el3fx-wxpm4-482wt-5axsr-38pwm"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-22",
@@ -2705,12 +2692,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.220Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.084Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/spkpzc3xel682bn-haz3l-wk4j5-anf8f"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-23",
@@ -2728,12 +2715,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.220Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.084Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hjccs5bmxk79edm-wmc3h-fgxee-ymdty-hwny2"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-24",
@@ -2751,12 +2738,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.220Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.083Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m-fsnla"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-28",
@@ -2773,12 +2760,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.220Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.083Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/hzdwx4grkcr5ffd-hssdh-ljblz-rdbcb-e6xyw-nblsn-6yhn5-9tssj-8rc5g"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-30",
@@ -2796,12 +2783,12 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.220Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.083Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/59wz23srenh2nyf-r7ahs-anzze-d3d7r-jwzn4"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   },
   {
     "date": "2027-01-31",
@@ -2819,11 +2806,11 @@
     "sourceType": "venue_calendar",
     "sourceStatus": "live",
     "confidence": "venue_calendar_api",
-    "lastScrapedAt": "2026-12-15T13:50:07.220Z",
+    "lastScrapedAt": "2026-12-16T08:27:54.083Z",
     "notes": [
       "Event page: https://www.bbycballard.com/events-one/grt92k757zb3tsn-byr9j-w2cpd-e3df2-t9xcd-4ssg4-zmgx6-k5ebf-mwbs9-9mnzs-mafwx-yszgl-ply6x-jl4te-f9lfw-jfznl-jkg8m-mn6l4-a6jnt-cdx6g-6sfl4-rdkl8-lzpwz-cfk5s-378zc-2dd5m-8dt5r"
     ],
     "dataStatus": "fresh",
-    "lastVerifiedAt": "2026-12-15T13:50:06.773Z"
+    "lastVerifiedAt": "2026-12-16T08:27:53.580Z"
   }
 ]
