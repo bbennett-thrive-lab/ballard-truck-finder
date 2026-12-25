@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T22:42:55.067Z",
+  "generatedAt": "2026-12-25T22:42:48.952Z",
   "dataStatus": "partial",
-  "lastSuccessfulAt": "2026-12-24T22:42:55.067Z",
+  "lastSuccessfulAt": "2026-12-25T22:42:48.952Z",
   "venues": [
     {
       "id": "stoup",
@@ -10,11 +10,11 @@
       "status": "live",
       "sourceStatus": "live",
       "source": "https://www.stoupbrewing.com/ballard/",
-      "message": "Parsed 26 Stoup food truck events.",
+      "message": "Parsed 27 Stoup food truck events.",
       "dataStatus": "fresh",
-      "lastAttemptedAt": "2026-12-24T22:42:55.067Z",
-      "lastSuccessfulAt": "2026-12-24T22:42:55.067Z",
-      "lastScrapedAt": "2026-12-24T22:42:55.067Z",
+      "lastAttemptedAt": "2026-12-25T22:42:48.952Z",
+      "lastSuccessfulAt": "2026-12-25T22:42:48.952Z",
+      "lastScrapedAt": "2026-12-25T22:42:48.952Z",
       "staleReason": null
     },
     {
@@ -26,7 +26,7 @@
       "source": "https://urbanfamilybrewing.com/home/calendar/",
       "message": "Parsed 36 Urban Family food truck events. Skipped 1 malformed event(s): Urban Family New Years Eve: Unable to parse calendar event range for New Years Eve Showing the last successful data until this source recovers.",
       "dataStatus": "stale",
-      "lastAttemptedAt": "2026-12-24T22:42:55.067Z",
+      "lastAttemptedAt": "2026-12-25T22:42:48.952Z",
       "lastSuccessfulAt": "2026-11-29T23:56:33.268Z",
       "lastScrapedAt": "2026-11-29T23:56:33.268Z",
       "staleReason": "Retained while Urban Family Brewing refresh is incomplete."
@@ -38,25 +38,25 @@
       "status": "live",
       "sourceStatus": "live",
       "source": "https://www.bbycballard.com/food-trucks-1-1",
-      "message": "Parsed 26 BBYC food truck events.",
+      "message": "Parsed 25 BBYC food truck events.",
       "dataStatus": "fresh",
-      "lastAttemptedAt": "2026-12-24T22:42:55.067Z",
-      "lastSuccessfulAt": "2026-12-24T22:42:55.067Z",
-      "lastScrapedAt": "2026-12-24T22:42:55.067Z",
+      "lastAttemptedAt": "2026-12-25T22:42:48.952Z",
+      "lastSuccessfulAt": "2026-12-25T22:42:48.952Z",
+      "lastScrapedAt": "2026-12-25T22:42:48.952Z",
       "staleReason": null
     },
     {
       "id": "obec",
       "name": "Obec Brewing",
       "address": "1144 NW 52nd St",
-      "status": "live",
-      "sourceStatus": "error",
+      "status": "pending",
+      "sourceStatus": "empty",
       "source": "https://obecbrewing.com/",
-      "message": "Obec calendar format was not recognized; previous data must be retained.",
-      "dataStatus": "error",
-      "lastAttemptedAt": "2026-12-24T22:42:55.067Z",
-      "lastSuccessfulAt": "2026-12-19T21:08:22.004Z",
-      "lastScrapedAt": "2026-12-19T21:08:22.004Z",
+      "message": "Parsed 0 Obec food truck events.",
+      "dataStatus": "fresh",
+      "lastAttemptedAt": "2026-12-25T22:42:48.952Z",
+      "lastSuccessfulAt": "2026-12-25T22:42:48.952Z",
+      "lastScrapedAt": "2026-12-25T22:42:48.952Z",
       "staleReason": null
     },
     {
@@ -69,9 +69,9 @@
       "foodUrl": "https://reubensbrews.com/location/ballard-taproom/",
       "message": "Reuben's Eats kitchen available; no rotating food truck schedule.",
       "dataStatus": "fresh",
-      "lastAttemptedAt": "2026-12-24T22:42:55.067Z",
-      "lastSuccessfulAt": "2026-12-24T22:42:55.067Z",
-      "lastScrapedAt": "2026-12-24T22:42:55.067Z",
+      "lastAttemptedAt": "2026-12-25T22:42:48.952Z",
+      "lastSuccessfulAt": "2026-12-25T22:42:48.952Z",
+      "lastScrapedAt": "2026-12-25T22:42:48.952Z",
       "staleReason": null
     },
     {
@@ -83,9 +83,9 @@
       "source": "https://www.luckyenvelopebrewing.com/",
       "message": "Parsed 0 Lucky Envelope food truck events.",
       "dataStatus": "fresh",
-      "lastAttemptedAt": "2026-12-24T22:42:55.067Z",
-      "lastSuccessfulAt": "2026-12-24T22:42:55.067Z",
-      "lastScrapedAt": "2026-12-24T22:42:55.067Z",
+      "lastAttemptedAt": "2026-12-25T22:42:48.952Z",
+      "lastSuccessfulAt": "2026-12-25T22:42:48.952Z",
+      "lastScrapedAt": "2026-12-25T22:42:48.952Z",
       "staleReason": null
     },
     {
@@ -98,9 +98,9 @@
       "foodUrl": "https://fairislebrewing.com/lamareamenu/",
       "message": "Fair Isle Brewing has onsite food or food partners; no rotating truck schedule emitted.",
       "dataStatus": "fresh",
-      "lastAttemptedAt": "2026-12-24T22:42:55.067Z",
-      "lastSuccessfulAt": "2026-12-24T22:42:55.067Z",
-      "lastScrapedAt": "2026-12-24T22:42:55.067Z",
+      "lastAttemptedAt": "2026-12-25T22:42:48.952Z",
+      "lastSuccessfulAt": "2026-12-25T22:42:48.952Z",
+      "lastScrapedAt": "2026-12-25T22:42:48.952Z",
       "staleReason": null
     },
     {
@@ -113,16 +113,16 @@
       "foodUrl": "https://greatnotion.com/pages/ballard-1",
       "message": "Great Notion Ballard has onsite food or food partners; no rotating truck schedule emitted.",
       "dataStatus": "fresh",
-      "lastAttemptedAt": "2026-12-24T22:42:55.067Z",
-      "lastSuccessfulAt": "2026-12-24T22:42:55.067Z",
-      "lastScrapedAt": "2026-12-24T22:42:55.067Z",
+      "lastAttemptedAt": "2026-12-25T22:42:48.952Z",
+      "lastSuccessfulAt": "2026-12-25T22:42:48.952Z",
+      "lastScrapedAt": "2026-12-25T22:42:48.952Z",
       "staleReason": null
     }
   ],
   "sourceCards": [
     {
       "title": "Manual scraper",
-      "body": "2 of 8 venue adapters produced current schedule data at 2026-12-24T22:42:57.626Z.",
+      "body": "2 of 8 venue adapters produced current schedule data at 2026-12-25T22:42:50.205Z.",
       "link": "data/schedule.json"
     },
     {
